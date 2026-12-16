@@ -1,10 +1,16 @@
-# Cyhilt · AI 产品与模型评测
+# Cyhilt　/　产品、数据与质量工程
 
-网络工程在读。关注视频生成、搜索体验和音频分类中的评测问题，喜欢从可以复现的失败样本出发，检验指标能否反映真实使用中的风险。
+网络工程专业在读。我喜欢把产品问题做成可以动手验证的小实验，也做日常用得上的工具。
 
-[查看完整项目与代码](https://github.com/Cyhilt/ai-eval-lab)　·　[下载离线演示](https://github.com/Cyhilt/ai-eval-lab/archive/refs/heads/main.zip)
+## 独立项目
 
-## 商品短视频中的图案什么时候消失了？
+| 项目 | 想解决的问题 | 可以试什么 |
+| --- | --- | --- |
+| [Agent Trace Check](https://github.com/Cyhilt/agent-trace-check) | 助手说「已预约」，工具真的成功了吗？ | 展开两版调用记录，追踪新增的失败用例。 |
+| [Funnel Shift](https://github.com/Cyhilt/funnel-shift) | 两端的转化率都提高了，为什么整体反而下降？ | 调整移动端占比，拆分流量结构和端内转化的影响。 |
+| [MeetGrid](https://github.com/Cyhilt/meetgrid) | 组员每半小时都有人空闲，为什么还是约不上会？ | 编辑时间表，匹配连续空档，导出日历。 |
+
+## [模型评测实验集](https://github.com/Cyhilt/ai-eval-lab)
 
 ![同一段视频的首帧、中间帧和末帧。杯身的白色星形在中间帧消失。](https://raw.githubusercontent.com/Cyhilt/ai-eval-lab/main/assets/timeline.png)
 
@@ -14,7 +20,7 @@
 
 [查看视频实验](https://github.com/Cyhilt/ai-eval-lab/tree/main/frame-audit)　·　[查看逐条结果](https://github.com/Cyhilt/ai-eval-lab/blob/main/frame-audit/results.csv)
 
-## 更多项目
+### 搜索复核与音频验证
 
 | 项目 | 评测问题与方法 | 工具 |
 | --- | --- | --- |
@@ -23,4 +29,4 @@
 
 三个项目均提供可复算的数据和脚本。下载解压后打开根目录的 `index.html`，可调整抽帧频率、复核商品样本或切换告警阈值。
 
-项目由 AI 辅助开发，使用合成或模拟数据，实验结果仅适用于标明的测试条件。
+实验和回归用例使用合成或模拟数据，结果仅反映各仓库中注明的测试条件。
