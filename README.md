@@ -4,11 +4,11 @@
 
 ## 独立项目
 
-| 项目 | 想解决的问题 | 可以试什么 |
+| 项目 | 想解决的问题 | 点击在线体验 |
 | --- | --- | --- |
-| [Agent Trace Check](https://github.com/Cyhilt/agent-trace-check) | 助手说「已预约」，工具真的成功了吗？ | 展开两版调用记录，追踪新增的失败用例。 |
-| [Funnel Shift](https://github.com/Cyhilt/funnel-shift) | 两端的转化率都提高了，为什么整体反而下降？ | 调整移动端占比，拆分流量结构和端内转化的影响。 |
-| [MeetGrid](https://github.com/Cyhilt/meetgrid) | 组员每半小时都有人空闲，为什么还是约不上会？ | 编辑时间表，匹配连续空档，导出日历。 |
+| [Agent Trace Check](https://github.com/Cyhilt/agent-trace-check) | 助手说「已预约」，工具真的成功了吗？ | [查看第 4 次调用的重复预约证据](https://cyhilt.github.io/agent-trace-check/) |
+| [Funnel Shift](https://github.com/Cyhilt/funnel-shift) | 两端的转化率都提高了，为什么整体反而下降？ | [调整流量占比，复算 31% → 49%](https://cyhilt.github.io/funnel-shift/) |
+| [MeetGrid](https://github.com/Cyhilt/meetgrid) | 组员每半小时都有人空闲，为什么还是约不上会？ | [勾选空闲时间，导出日历](https://cyhilt.github.io/meetgrid/) |
 
 ## [模型评测实验集](https://github.com/Cyhilt/ai-eval-lab)
 
@@ -27,6 +27,6 @@
 | [商品搜索质量复核](https://github.com/Cyhilt/ai-eval-lab/tree/main/search-review) | 同样标价 9.9 元，一款只能买到保护套，另一款能买到整副耳机。用 18 条模拟样本核对证据，区分误判、漏判和待核验。 | Excel、SQL、JavaScript |
 | [音频分类跨声源验证](https://github.com/Cyhilt/ai-eval-lab/tree/main/audio-validation) | 固定 144 条合成测试片段，比较训练时见过和未见过相同声源的表现。近满告警命中数从 48/48 降至 30/48。 | Python、NumPy、KNN |
 
-三个项目均提供可复算的数据和脚本。下载解压后打开根目录的 `index.html`，可调整抽帧频率、复核商品样本或切换告警阈值。
+[下载实验集](https://github.com/Cyhilt/ai-eval-lab/archive/refs/heads/main.zip)，解压后打开根目录的 `index.html`，可调整抽帧频率、复核商品样本或切换告警阈值。
 
 实验和回归用例使用合成或模拟数据，结果仅反映各仓库中注明的测试条件。
